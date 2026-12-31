@@ -1,0 +1,43 @@
+fields:
+    heading:
+        type: textarea
+        label: Headline
+        rows: 3
+        default: I design digital products people actually enjoy using.
+    intro:
+        type: textarea
+        label: Introduction
+        rows: 4
+        default: Eleven years of product work for teams who care about the parts nobody demos — the empty states, the error copy, the second visit.
+    primaryLabel:
+        type: text
+        label: Primary button label
+        default: Start a project
+    primaryUrl:
+        type: url
+        label: Primary button link
+        default: /#contact
+    secondaryLabel:
+        type: text
+        label: Secondary link label
+        default: See selected work
+    secondaryUrl:
+        type: url
+        label: Secondary link
+        default: /projects
+    availability:
+        type: text
+        label: Availability note
+        default: Open for two projects this spring
+    showAvailability:
+        type: toggle
+        label: Show availability note
+        default: "1"
+    portrait:
+        type: image
+        label: Portrait
+        default: /images/portrait.jpg
+    portraitAlt:
+        type: text
+        label: Portrait alt text
+        default: Atlas Flynn

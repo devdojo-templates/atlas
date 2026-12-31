@@ -1,0 +1,8 @@
+[
+    { "name": "Figma", "note": "Interface and systems" },
+    { "name": "Linear", "note": "Everything that has a deadline" },
+    { "name": "Cursor", "note": "Prototypes and front-end" },
+    { "name": "Obsidian", "note": "Research and writing" },
+    { "name": "Rive", "note": "Motion and micro-interaction" },
+    { "name": "Notion", "note": "Documentation and handover" }
+]

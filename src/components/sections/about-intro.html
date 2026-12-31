@@ -1,0 +1,32 @@
+<Props
+    statement="I work with small teams on products that people rely on rather than merely enjoy. That usually means doing the research nobody scheduled, redrawing a flow until it stops needing explanation, and staying long enough to see it survive contact with real use."
+    secondary="Before going independent I led design for payments at Harbor and built the team there from two people to nine. I still prefer being in the shared branch to being in the review."
+    contactLabel="Get in touch"
+    cvLabel="Download CV"
+    cvUrl="/about"
+/>
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 py-20 md:py-28">
+        <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
+            <div class="lg:col-span-8">
+                <p class="reveal font-display text-2xl leading-9 text-pretty text-ink md:text-3xl md:leading-11">{statement}</p>
+                <p class="reveal mt-8 max-w-[62ch] text-base text-pretty text-muted [--reveal-delay:90ms]">{secondary}</p>
+            </div>
+
+            <div class="reveal lg:col-span-4 [--reveal-delay:160ms]">
+                <h2 class="text-sm font-medium text-muted">{contactLabel}</h2>
+                <dl class="mt-5 space-y-4">
+                    <div>
+                        <dt class="sr-only">Email</dt>
+                        <dd class="text-base"><a href="mailto:{site.email}" class="underline decoration-line underline-offset-4 hover:text-accent hover:decoration-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{site.email}</a></dd>
+                    </div>
+                    <div>
+                        <dt class="sr-only">Phone</dt>
+                        <dd class="text-base tabular-nums text-muted">{site.phone}</dd>
+                    </div>
+                </dl>
+                <a href="{cvUrl}" class="mt-6 inline-block rounded-full border border-ink/15 px-4 py-2 text-sm font-medium hover:border-ink hover:bg-ink hover:text-canvas focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{cvLabel}</a>
+            </div>
+        </div>
+    </div>
+</section>

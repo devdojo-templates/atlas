@@ -1,0 +1,23 @@
+fields:
+    statement:
+        type: textarea
+        label: Statement
+        rows: 5
+        default: I work with small teams on products that people rely on rather than merely enjoy. That usually means doing the research nobody scheduled, redrawing a flow until it stops needing explanation, and staying long enough to see it survive contact with real use.
+    secondary:
+        type: textarea
+        label: Supporting paragraph
+        rows: 4
+        default: Before going independent I led design for payments at Harbor and built the team there from two people to nine. I still prefer being in the shared branch to being in the review.
+    contactLabel:
+        type: text
+        label: Contact column heading
+        default: Get in touch
+    cvLabel:
+        type: text
+        label: CV button label
+        default: Download CV
+    cvUrl:
+        type: url
+        label: CV link
+        default: /about

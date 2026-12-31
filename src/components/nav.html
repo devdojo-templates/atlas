@@ -1,0 +1,42 @@
+<Props
+    ctaLabel="Start a project"
+    ctaUrl="/#contact"
+    showRole="1"
+/>
+<header class="site-header sticky top-0 z-40" data-header>
+    <div class="header-inner mx-auto flex max-w-5xl items-center gap-3 px-6">
+        <a href="/" aria-label="Homepage" class="flex shrink-0 items-center gap-2.5 rounded-full text-base font-semibold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+            <svg viewBox="0 0 32 32" class="size-5 shrink-0" aria-hidden="true">
+                <path d="M16 2 29 16 16 30Z" fill="currentColor"/>
+                <path d="M16 2 3 16 16 30Z" fill="currentColor" opacity=".35"/>
+            </svg>
+            <span>{site.author}</span>
+        </a>
+
+        <If showRole>
+            <p class="nav-meta border-l border-line pl-3 text-sm text-muted max-lg:hidden">{site.role}</p>
+        </If>
+
+        <nav aria-label="Primary" class="ml-auto hidden items-center gap-1 md:flex">
+            <Foreach site.nav_links="link">
+                <a href="{link.url}" class="nav-link rounded-full px-3 py-1.5 text-[0.8125rem] font-medium text-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{link.label}</a>
+            </Foreach>
+        </nav>
+
+        <a href="{ctaUrl}" class="nav-cta ml-auto hidden shrink-0 rounded-full bg-ink px-4 py-1.5 text-[0.8125rem] font-medium text-canvas hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:ml-3 md:block">{ctaLabel}</a>
+
+        <details class="relative ml-auto md:hidden" data-mobile-menu>
+            <summary class="nav-toggle flex size-9 cursor-pointer list-none items-center justify-center rounded-full border border-ink/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent" aria-label="Open menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="size-6 shrink-0" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/>
+                </svg>
+            </summary>
+            <div class="absolute right-0 mt-3 w-56 rounded-2xl border border-line bg-surface p-2 shadow-lg shadow-ink/5">
+                <Foreach site.nav_links="link">
+                    <a href="{link.url}" class="block rounded-xl px-3 py-2.5 text-base text-ink hover:bg-canvas">{link.label}</a>
+                </Foreach>
+                <a href="{ctaUrl}" class="mt-1 block rounded-xl bg-ink px-3 py-2.5 text-base text-canvas">{ctaLabel}</a>
+            </div>
+        </details>
+    </div>
+</header>

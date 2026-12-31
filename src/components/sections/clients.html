@@ -1,0 +1,11 @@
+<Props label="Selected clients over the past decade" />
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 pt-4 pb-20 md:pb-24">
+        <p class="reveal text-sm text-muted">{label}</p>
+        <ul role="list" class="mt-8 flex flex-wrap items-center gap-x-3 gap-y-3">
+            <Foreach clients="client">
+                <li class="reveal drift rounded-full border border-line bg-surface/70 px-4 py-2 text-base backdrop-blur-sm [&:nth-child(3n+2)]:[--drift-delay:1.4s] [&:nth-child(3n)]:[--drift-delay:2.8s]">{client.name}</li>
+            </Foreach>
+        </ul>
+    </div>
+</section>

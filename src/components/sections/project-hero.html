@@ -1,0 +1,56 @@
+<Props
+    title="Project"
+    category=""
+    year=""
+    client=""
+    role=""
+    summary=""
+    outcome=""
+    image=""
+    imageAlt=""
+    backLabel="All projects"
+    backUrl="/projects"
+/>
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 pt-10 pb-16 md:pb-20">
+        <a href="{backUrl}" class="inline-flex items-center gap-2 text-sm text-muted hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" class="size-4 shrink-0" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 8h-11m0 0 4-4m-4 4 4 4"/>
+            </svg>
+            {backLabel}
+        </a>
+
+        <h1 class="display-hero mt-8 max-w-[20ch] font-display font-normal text-balance">{title}</h1>
+        <p class="mt-6 max-w-[56ch] text-lg text-pretty text-muted">{summary}</p>
+
+        <dl class="mt-10 grid grid-cols-2 gap-y-8 border-t border-line pt-8 md:grid-cols-4">
+            <div>
+                <dt class="text-sm text-muted">Client</dt>
+                <dd class="mt-1.5 text-base font-medium">{client}</dd>
+            </div>
+            <div>
+                <dt class="text-sm text-muted">Year</dt>
+                <dd class="mt-1.5 text-base font-medium tabular-nums">{year}</dd>
+            </div>
+            <div>
+                <dt class="text-sm text-muted">Discipline</dt>
+                <dd class="mt-1.5 text-base font-medium">{category}</dd>
+            </div>
+            <div>
+                <dt class="text-sm text-muted">Role</dt>
+                <dd class="mt-1.5 text-base font-medium text-pretty">{role}</dd>
+            </div>
+        </dl>
+
+        <If outcome>
+            <p class="mt-8 inline-flex items-center gap-2 rounded-full bg-ink py-1.5 pr-4 pl-3 text-sm font-medium text-canvas">
+                <span class="size-1.5 shrink-0 rounded-full bg-accent-lift" aria-hidden="true"></span>
+                {outcome}
+            </p>
+        </If>
+
+        <If image>
+            <img loading="lazy" decoding="async" src="{image}" alt="{imageAlt}" width="1600" height="1067" class="mt-12 aspect-3/2 w-full rounded-3xl object-cover outline-1 -outline-offset-1 outline-ink/10">
+        </If>
+    </div>
+</section>

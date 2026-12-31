@@ -1,0 +1,22 @@
+fields:
+    ctaLabel:
+        type: text
+        label: Button label
+        default: Start a project
+    ctaUrl:
+        type: url
+        label: Button link
+        default: /#contact
+    showRole:
+        type: toggle
+        label: Show role beside the name
+        default: "1"
+    links:
+        type: repeater
+        label: Navigation links
+        source: site.nav_links
+        item_label: label
+        add_button_label: Add link
+        sub_fields:
+            label: text
+            url: url

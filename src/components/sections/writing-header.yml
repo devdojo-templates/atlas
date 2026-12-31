@@ -1,0 +1,8 @@
+fields:
+    title: { type: text, label: Title, default: Entry }
+    description: { type: textarea, label: Standfirst, rows: 3, default: "" }
+    dateFormatted: { type: text, label: Date, default: "" }
+    readTime: { type: text, label: Read time, default: "" }
+    topic: { type: text, label: Topic, default: "" }
+    backLabel: { type: text, label: Back link label, default: All writing }
+    backUrl: { type: url, label: Back link, default: /writing }

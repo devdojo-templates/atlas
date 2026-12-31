@@ -1,0 +1,17 @@
+<Props heading="Where I have worked" />
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 py-20 md:py-28">
+        <h2 class="display-section reveal font-display font-normal text-balance">{heading}</h2>
+        <ul role="list" class="mt-12 border-t border-line">
+            <Foreach experience="role">
+                <li class="reveal grid gap-2 border-b border-line py-7 md:grid-cols-12 md:gap-8">
+                    <p class="text-sm tabular-nums text-muted md:col-span-3">{role.period}</p>
+                    <div class="md:col-span-9">
+                        <h3 class="font-display text-lg font-normal">{role.role}<span class="text-muted"> — {role.company}</span></h3>
+                        <p class="mt-2 max-w-[62ch] text-base text-pretty text-muted">{role.note}</p>
+                    </div>
+                </li>
+            </Foreach>
+        </ul>
+    </div>
+</section>

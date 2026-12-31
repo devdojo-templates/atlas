@@ -1,0 +1,24 @@
+<Props
+    heading="Tell me what you are building."
+    intro="If you have a product that is nearly right and stuck, or a blank page and a deadline, I would like to hear about it. A first call is thirty minutes and costs nothing."
+    primaryLabel="Book a call"
+    primaryUrl="mailto:hello@atlasflynn.com"
+    secondaryLabel="Email me directly"
+    anchor="contact"
+/>
+<section id="{anchor}" class="bg-ink text-canvas" data-invert-header>
+    <div class="mx-auto max-w-5xl px-6 py-24 text-center md:py-32">
+        <h2 class="display-section reveal mx-auto max-w-[22ch] font-display font-normal text-balance">{heading}</h2>
+        <p class="reveal mx-auto mt-6 max-w-[56ch] text-lg text-pretty text-canvas/70 [--reveal-delay:90ms]">{intro}</p>
+
+        <div class="reveal mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-4 [--reveal-delay:170ms]">
+            <a href="{primaryUrl}" class="rounded-full bg-canvas px-5 py-3 text-base font-medium text-ink hover:bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-canvas">{primaryLabel}</a>
+            <a href="mailto:{site.email}" class="text-base font-medium text-canvas/80 underline decoration-canvas/30 underline-offset-4 hover:text-canvas hover:decoration-canvas focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-canvas">{secondaryLabel}</a>
+        </div>
+
+        <p class="reveal mt-12 flex items-center justify-center gap-2 text-sm text-canvas/60 [--reveal-delay:240ms]">
+            <span class="size-1.5 shrink-0 rounded-full bg-accent-lift" aria-hidden="true"></span>
+            {site.availability}
+        </p>
+    </div>
+</section>

@@ -1,0 +1,38 @@
+<Props
+    title="Atlas Flynn — Developer/Designer"
+    description="Developer and designer working with teams on interfaces, design systems, and the writing in between."
+    atmosphere="/images/atmosphere.jpg"
+    showAtmosphere="1"
+/>
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{title}</title>
+    <meta name="description" content="{description}">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <Vite src="src/css/site.css" />
+</head>
+<body class="isolate bg-canvas font-sans text-ink" data-instant-navigation>
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-canvas">Skip to content</a>
+
+    <If showAtmosphere>
+        <div class="grain pointer-events-none absolute inset-x-0 top-0 -z-10 h-[46rem] overflow-hidden" aria-hidden="true">
+            <img src="{atmosphere}" alt="" width="2400" height="1028" class="size-full object-cover object-[center_28%] opacity-65" data-atmosphere>
+            <div class="atmosphere-veil absolute inset-0"></div>
+            <div class="atmosphere-scrim absolute inset-x-0 top-0 h-50"></div>
+        </div>
+    </If>
+
+    <Nav/>
+    <main id="main">
+        <Slot />
+    </main>
+    <Footer/>
+    <script src="/js/main.js" defer></script>
+</body>
+</html>

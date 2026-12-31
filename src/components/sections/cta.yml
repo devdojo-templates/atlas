@@ -1,0 +1,26 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: Tell me what you are building.
+    intro:
+        type: textarea
+        label: Introduction
+        rows: 4
+        default: If you have a product that is nearly right and stuck, or a blank page and a deadline, I would like to hear about it. A first call is thirty minutes and costs nothing.
+    primaryLabel:
+        type: text
+        label: Primary button label
+        default: Book a call
+    primaryUrl:
+        type: url
+        label: Primary button link
+        default: mailto:hello@atlasflynn.com
+    secondaryLabel:
+        type: text
+        label: Secondary link label
+        default: Email me directly
+    anchor:
+        type: text
+        label: Anchor id
+        default: contact

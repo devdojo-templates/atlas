@@ -1,0 +1,16 @@
+<LayoutsMain :title="project.title" :description="project.summary">
+    <SectionsProjectHero
+        :title="project.title"
+        :category="project.category"
+        :year="project.year"
+        :client="project.client"
+        :role="project.role"
+        :summary="project.summary"
+        :outcome="project.outcome"
+        :image="project.image"
+        :imageAlt="project.imageAlt"
+    />
+    <SectionsEntryBody :content="project.content" width="wide"/>
+    <SectionsMoreProjects :items="entries" :current="project.slug"/>
+    <SectionsCta/>
+</LayoutsMain>

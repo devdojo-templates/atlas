@@ -1,0 +1,17 @@
+{
+    "name": "Atlas",
+    "dialect": "html",
+    "description": "A warm, atmospheric personal site for a designer who also writes — a cirrus wash dissolving into sand-coloured paper, DM Serif Display headlines, a header that inverts over the dark closing panel, and a case-study grid over a compact writing list.",
+    "icon": "🧭",
+    "repo": "https://github.com/devdojo-templates/atlas",
+    "order": 32,
+    "category": "portfolio",
+    "theme": "light",
+    "accent": "#0F5257",
+    "pages": [
+        "Home",
+        "Projects",
+        "Writing",
+        "About"
+    ]
+}

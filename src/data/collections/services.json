@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Product design, end to end",
+        "description": "I join early, learn the domain properly, and stay through to the release notes. Discovery, flows, interface, and the unglamorous states nobody demos.",
+        "tags": "Discovery · Interface · Prototyping"
+    },
+    {
+        "title": "Design systems that survive contact",
+        "description": "A system is only real once a second team ships with it. I build the tokens, the components, and the documentation that stops it drifting six months later.",
+        "tags": "Tokens · Components · Documentation"
+    },
+    {
+        "title": "Rescuing work already in flight",
+        "description": "Sometimes a product is nearly right and stalled. I come in for a short, honest audit and leave a plan the team can actually execute.",
+        "tags": "Audit · Roadmap · Handover"
+    },
+    {
+        "title": "Design partnership for founding teams",
+        "description": "A standing arrangement for companies without a design hire yet. Regular time, real ownership, and a bar that holds while you look for someone permanent.",
+        "tags": "Retainer · Strategy · Hiring"
+    }
+]

@@ -1,0 +1,30 @@
+<Props
+    title="Entry"
+    description=""
+    dateFormatted=""
+    readTime=""
+    topic=""
+    backLabel="All writing"
+    backUrl="/writing"
+/>
+<section class="border-b border-line">
+    <div class="mx-auto max-w-3xl px-6 pt-10 pb-14">
+        <a href="{backUrl}" class="inline-flex items-center gap-2 text-sm text-muted hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" class="size-4 shrink-0" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 8h-11m0 0 4-4m-4 4 4 4"/>
+            </svg>
+            {backLabel}
+        </a>
+
+        <h1 class="mt-8 font-display text-4xl font-normal tracking-tight text-pretty md:text-5xl">{title}</h1>
+        <p class="mt-5 text-lg text-pretty text-muted">{description}</p>
+
+        <div class="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-line pt-6 text-sm text-muted">
+            <span class="tabular-nums">{dateFormatted}</span>
+            <span aria-hidden="true">·</span>
+            <span class="tabular-nums">{readTime}</span>
+            <span aria-hidden="true">·</span>
+            <span>{topic}</span>
+        </div>
+    </div>
+</section>

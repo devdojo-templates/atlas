@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+    <style>
+        .a { fill: #131312 }
+        .b { fill: #131312; opacity: .35 }
+        @media (prefers-color-scheme: dark) {
+            .a { fill: #F2F1EE }
+            .b { fill: #F2F1EE; opacity: .4 }
+        }
+    </style>
+    <path class="a" d="M16 2 29 16 16 30Z"/>
+    <path class="b" d="M16 2 3 16 16 30Z"/>
+</svg>

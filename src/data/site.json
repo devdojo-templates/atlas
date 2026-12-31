@@ -1,0 +1,20 @@
+{
+    "name": "Atlas",
+    "author": "Atlas Flynn",
+    "role": "Developer/Designer",
+    "email": "hello@atlasflynn.com",
+    "phone": "+351 912 000 114",
+    "location": "Lisbon",
+    "availability": "Open for two projects this spring",
+    "footer_note": "Working from Lisbon with teams in London, Berlin, and New York.",
+    "nav_links": [
+        { "label": "Work", "url": "/projects" },
+        { "label": "Writing", "url": "/writing" },
+        { "label": "About", "url": "/about" }
+    ],
+    "social": [
+        { "label": "Read.cv", "url": "https://read.cv" },
+        { "label": "LinkedIn", "url": "https://linkedin.com" },
+        { "label": "Are.na", "url": "https://are.na" }
+    ]
+}

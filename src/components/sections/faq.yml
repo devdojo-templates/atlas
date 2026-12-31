@@ -1,0 +1,18 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: Before we start
+    intro:
+        type: textarea
+        label: Introduction
+        rows: 3
+        default: The questions that come up in almost every first call.
+    faq:
+        type: repeater
+        label: Questions
+        item_label: question
+        add_button_label: Add question
+        sub_fields:
+            question: text
+            answer: textarea

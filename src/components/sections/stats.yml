@@ -1,0 +1,14 @@
+fields:
+    countUp:
+        type: toggle
+        label: Animate numbers on scroll
+        default: "1"
+    stats:
+        type: repeater
+        label: Statistics
+        item_label: label
+        add_button_label: Add statistic
+        sub_fields:
+            value: text
+            suffix: text
+            label: text

@@ -1,0 +1,13 @@
+fields:
+    title: text
+    slug: text
+    link: url
+    category: text
+    year: text
+    client: text
+    role: text
+    summary: textarea
+    image: image
+    imageAlt: text
+    outcome: text
+    content: richtext

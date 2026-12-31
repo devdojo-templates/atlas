@@ -1,0 +1,25 @@
+<Props
+    heading="More writing"
+    current=""
+    :limit="4"
+    :items="[]"
+/>
+<section class="border-b border-line">
+    <div class="mx-auto max-w-3xl px-6 py-16">
+        <h2 class="font-display text-2xl font-normal tracking-tight">{heading}</h2>
+        <ul role="list" class="mt-8 border-t border-line">
+            <Foreach items="item">
+                <If condition="item.slug != current">
+                    <If condition="loop.index < limit">
+                    <li class="border-b border-line">
+                        <a href="{item.link}" class="group flex flex-col gap-1 py-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
+                            <h3 class="font-display text-lg font-normal text-pretty group-hover:text-accent">{item.title}</h3>
+                            <p class="text-sm tabular-nums text-muted">{item.dateFormatted} · {item.readTime}</p>
+                        </a>
+                    </li>
+                    </If>
+                </If>
+            </Foreach>
+        </ul>
+    </div>
+</section>

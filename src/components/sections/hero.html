@@ -1,0 +1,42 @@
+<Props
+    heading="I design digital products people actually enjoy using."
+    intro="Eleven years of product work for teams who care about the parts nobody demos — the empty states, the error copy, the second visit."
+    primaryLabel="Start a project"
+    primaryUrl="/#contact"
+    secondaryLabel="See selected work"
+    secondaryUrl="/projects"
+    availability="Open for two projects this spring"
+    showAvailability="1"
+    portrait="/images/portrait.jpg"
+    portraitAlt="Atlas Flynn"
+/>
+<section class="relative">
+    <div class="mx-auto max-w-5xl px-6 pt-20 pb-20 md:pt-28 md:pb-28">
+        <If showAvailability>
+            <p class="reveal mb-8 inline-flex items-center gap-2 rounded-full border border-line bg-surface/70 py-1.5 pr-4 pl-3 text-sm text-muted backdrop-blur-sm">
+                <span class="relative flex size-1.5 shrink-0" aria-hidden="true">
+                    <span class="absolute inline-flex size-full animate-ping rounded-full bg-accent opacity-60"></span>
+                    <span class="relative inline-flex size-1.5 rounded-full bg-accent"></span>
+                </span>
+                {availability}
+            </p>
+        </If>
+
+        <h1 class="display-hero reveal max-w-[28ch] font-display font-normal text-balance [--reveal-delay:60ms]">{heading}</h1>
+
+        <p class="reveal mt-7 max-w-[46ch] text-lg text-pretty text-muted [--reveal-delay:140ms]">{intro}</p>
+
+        <div class="reveal mt-9 flex flex-wrap items-center gap-3 [--reveal-delay:220ms]">
+            <a href="{primaryUrl}" class="rounded-full bg-ink px-5 py-2.5 text-base font-medium text-canvas hover:bg-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{primaryLabel}</a>
+            <a href="{secondaryUrl}" class="rounded-full border border-line bg-surface/70 px-5 py-2.5 text-base font-medium backdrop-blur-sm hover:border-ink/25 hover:bg-surface focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{secondaryLabel}</a>
+        </div>
+
+        <div class="reveal mt-14 flex items-center gap-3 border-t border-line pt-6 [--reveal-delay:300ms]">
+            <img src="{portrait}" alt="{portraitAlt}" width="120" height="120" class="size-10 shrink-0 rounded-full object-cover object-top outline-1 -outline-offset-1 outline-ink/10">
+            <p class="text-base">
+                <span class="font-medium">{site.author}</span>
+                <span class="text-muted"> — {site.role}, {site.location}</span>
+            </p>
+        </div>
+    </div>
+</section>

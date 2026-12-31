@@ -1,0 +1,10 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: Work
+    intro:
+        type: textarea
+        label: Introduction
+        rows: 3
+        default: Selected projects from the past few years.

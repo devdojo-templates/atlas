@@ -1,0 +1,52 @@
+[
+    {
+        "title": "The interface that explains itself",
+        "slug": "the-interface-that-explains-itself",
+        "link": "/writing/the-interface-that-explains-itself",
+        "description": "Tooltips are a tax on a design that did not finish its job. A short argument for spending the explanation budget on the thing itself.",
+        "dateFormatted": "18 March 2026",
+        "readTime": "6 min read",
+        "topic": "Craft",
+        "content": "<p>Every tooltip is a small confession. It says: this control does not communicate its own purpose, so we have attached a paragraph to it. Sometimes that is genuinely the right call. Far more often it is a design that stopped one revision early, and the tooltip is the patch.</p><h2>The explanation budget</h2><p>Think of every screen as having a fixed budget for explanation. You can spend it on labels, on empty states, on help text, on onboarding, or on making the thing self-evident. The budget is fixed but the returns are not — money spent on making the object itself legible keeps paying, and money spent on text about the object has to be re-earned by every new user, in every language you translate into.</p><p>When I audit a product, I count the words of instruction on the primary flow. It is a crude measure and it is almost always revealing. A checkout with three hundred words of guidance does not have a copy problem.</p><h2>What replaces the tooltip</h2><p>Usually one of four things. A better label, which is free. A visible default that demonstrates the expected input. A preview of the consequence, so the control explains itself by showing its effect. Or removing the option entirely, because the tooltip was compensating for a decision the product should have made on the user's behalf.</p><p>That last one is the uncomfortable option and the most frequently correct.</p><h2>When the tooltip is right</h2><p>Domain terms that the user must learn anyway — a tax classification, a clinical measure, an industry unit — deserve a definition close at hand. The test is whether the explanation teaches something durable about the domain, or merely patches something local about your interface. The first is a service. The second is debt.</p><p>The goal was never zero words. It was to stop using text to apologise for form.</p>"
+    },
+    {
+        "title": "Designing for the second visit",
+        "slug": "designing-for-the-second-visit",
+        "link": "/writing/designing-for-the-second-visit",
+        "description": "Onboarding gets the attention and the budget. The second session is where products are actually won or lost.",
+        "dateFormatted": "2 February 2026",
+        "readTime": "5 min read",
+        "topic": "Product",
+        "content": "<p>We over-design first runs. There is a whole genre of case study about the welcome flow, the progress dots, the confetti at the end. Almost none about the moment three days later when someone opens the product again and has to remember why they liked it.</p><h2>The second session has no momentum</h2><p>On the first visit the user arrives with intent. They clicked an ad, read a recommendation, decided to try the thing. That intent carries them through a surprising amount of friction. By the second visit the intent has gone and been replaced by something much weaker: mild curiosity, or an obligation they set themselves.</p><p>So the second session has to supply its own reason. Usually that means showing the user their own work — the note they started, the project half-configured, the data that arrived while they were away — rather than the product's features.</p><h2>Empty states are a second-visit problem</h2><p>A first-run empty state can be aspirational, because the user has not invested anything yet. A second-visit empty state is a report card, and if it still says <em>nothing here yet</em> after a real attempt, the product has told the user their effort produced nothing.</p><p>The fix is rarely more encouragement. It is finding something true to show: a partial result, a related example, a next action sized for the five minutes the person actually has.</p><h2>A cheap diagnostic</h2><p>Look at your analytics for the ratio of second sessions to first sessions, then look at how much design time went into each. In most teams I have worked with the ratio of attention is roughly inverted from the ratio of importance. Moving even a fraction of the onboarding budget to day three is the highest-leverage reallocation available to most products.</p>"
+    },
+    {
+        "title": "What a design system owes its users",
+        "slug": "what-a-design-system-owes-its-users",
+        "link": "/writing/what-a-design-system-owes-its-users",
+        "description": "A system that is easier to fight than to follow will be fought. Notes on adoption, escape hatches, and the myth of coverage.",
+        "dateFormatted": "9 December 2025",
+        "readTime": "7 min read",
+        "topic": "Systems",
+        "content": "<p>Every design system I have seen fail did so the same way. Not with a dramatic rejection — with a slow accumulation of one-off components in feature branches, each with a reasonable justification, until the system described a product that no longer existed.</p><h2>Adoption is a usability outcome</h2><p>We talk about adoption as though it were a political problem, solved by mandates and audits. It is mostly a usability problem. If using the system takes longer than not using it, engineers will not use it, and they will be right not to.</p><p>The measure that matters is time-to-correct-component. If a developer needs four minutes to find out whether the thing they need exists, they will spend those four minutes writing it instead. Search, naming, and a real example per component beat any amount of governance.</p><h2>Coverage is the wrong ambition</h2><p>Systems chase completeness — every variant, every state, every edge — and completeness is unreachable and not especially valuable. The top twenty components carry almost all the surface area of most products. A system that does those twenty superbly and says nothing about the rest is more useful than one that does two hundred adequately.</p><h2>Build the escape hatch on purpose</h2><p>Teams will need to do something the system does not support. That is not a failure; it is Tuesday. The question is whether they leave the system cleanly or hack it.</p><p>Give them a documented way out: a primitive layer beneath the components, made of the same tokens. Work built on the escape hatch stays visually coherent and, crucially, stays visible — it becomes the roadmap for what to absorb next.</p><h2>What it owes</h2><p>Speed, honesty about its own limits, and a way to leave. Everything else is decoration.</p>"
+    },
+    {
+        "title": "Notes on pacing a landing page",
+        "slug": "notes-on-pacing-a-landing-page",
+        "link": "/writing/notes-on-pacing-a-landing-page",
+        "description": "Most weak landing pages are not ugly. They are evenly spaced, and evenness reads as indifference.",
+        "dateFormatted": "21 October 2025",
+        "readTime": "4 min read",
+        "topic": "Craft",
+        "content": "<p>Show me a landing page that feels cheap and I will usually find that every section is the same height, the same rhythm, and the same shape. Nothing is emphasised, so nothing is important, and the eye slides off the whole thing.</p><h2>Rhythm is the argument</h2><p>A page makes an argument, and arguments have emphasis. Some points deserve a full viewport and silence around them; others are a single line in a list. When every section gets identical treatment you have told the reader that the fourth feature matters exactly as much as the headline, which is not what you believe.</p><h2>Three moves that fix most pages</h2><p>Break the container at least once — one full-bleed moment gives the eye a reason to keep going. Vary the section shapes so a card grid never sits directly beneath another card grid. And let the space above a heading be larger than the space below it, so headings belong to the content they introduce rather than floating between two blocks.</p><h2>The squint test</h2><p>Zoom out until the type is unreadable and look at the page as grey blocks. You should see obvious variation in density and a clear path through it. If it looks like a evenly ruled page of a notebook, the problem is not the copy or the colour. It is that nothing has been decided.</p>"
+    },
+    {
+        "title": "Against the dashboard",
+        "slug": "against-the-dashboard",
+        "link": "/writing/against-the-dashboard",
+        "description": "The default answer to any data question has become a grid of charts nobody reads. There is usually a better shape.",
+        "dateFormatted": "3 September 2025",
+        "readTime": "6 min read",
+        "topic": "Product",
+        "content": "<p>Someone asks for visibility, and within a sprint there is a dashboard: eight cards, four charts, a date range picker, and a number at the top that nobody can explain the provenance of. Six months later it is opened twice a week, mostly by the person who built it.</p><h2>Dashboards answer questions nobody asked</h2><p>A dashboard is a hedge. Rather than find out which decision the user is trying to make, it displays everything that might be relevant and delegates the analysis back to them. That is a reasonable move when you genuinely do not know the questions. It is a poor one when you do and have not bothered to ask.</p><h2>What usually works better</h2><p>A single answer, in a sentence, with the working shown underneath. Most people asking for a dashboard want to know whether something is fine. Tell them it is fine, tell them what would change that, and let them expand into the detail if they want it.</p><p>Where genuine exploration is needed, a good table beats a grid of charts almost every time. Tables sort, filter, and compare — the three things people actually do with data — and they do not force a visual encoding onto a question that has not been formed yet.</p><h2>The one good dashboard</h2><p>The exception is monitoring: a small number of known metrics, watched continuously, where deviation is the signal. That is a real job and dashboards do it well. The failure is applying that pattern to every question a product has about itself.</p><p>Before building one, try writing the sentence the user is hoping to read. If you can write it, build that instead.</p>"
+    }
+]

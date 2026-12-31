@@ -1,0 +1,12 @@
+fields:
+    label:
+        type: text
+        label: Label
+        default: Selected clients over the past decade
+    clients:
+        type: repeater
+        label: Clients
+        item_label: name
+        add_button_label: Add client
+        sub_fields:
+            name: text

@@ -1,0 +1,322 @@
+@import "tailwindcss";
+
+@theme {
+    /* A warm sand ground rather than a neutral grey — the whole page reads
+       as paper lit by daylight. */
+    --color-canvas: #FAF8F5;
+    --color-surface: #FFFFFF;
+    --color-raised: #F5F0EA;
+    --color-ink: #121110;
+    --color-muted: #6B5E4D;
+    /* Decorative only — separators, list markers, disabled glyphs. Never
+       body text: it does not clear AA at small sizes. */
+    --color-faint: #9A8A70;
+    --color-line: #EBE4D9;
+    --color-accent: #0F5257;
+    --color-accent-ink: #FFFFFF;
+    /* The accent is too dark to read on ink; this is its dark-surface twin. */
+    --color-accent-lift: #4FB3A5;
+
+    --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "DM Serif Display", ui-serif, Georgia, serif;
+}
+
+body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+}
+
+/* DM Serif Display ships one weight. Asking for a bolder one only invites
+   the browser to synthesise it, so display type is always 400. */
+.font-display {
+    font-weight: 400;
+}
+
+/* ---------------------------------------------------------------
+   Display sizes
+   --------------------------------------------------------------- */
+@utility display-hero {
+    font-size: clamp(2.75rem, 6.5vw, 4.5rem);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+}
+
+@utility display-section {
+    font-size: clamp(2rem, 3.6vw, 2.75rem);
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+}
+
+@utility display-stat {
+    font-size: clamp(2.25rem, 4vw, 3rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+}
+
+/* ---------------------------------------------------------------
+   Atmosphere — the signature.
+   A photographed cloud field sits behind the top of the page and is
+   dissolved into the canvas by a gradient, so the page appears to
+   emerge out of daylight rather than sit on a coloured band.
+   --------------------------------------------------------------- */
+.atmosphere-veil {
+    background-image: linear-gradient(
+        to bottom,
+        rgb(250 248 245 / 0.35) 0%,
+        rgb(250 248 245 / 0.10) 18%,
+        transparent 30%,
+        var(--color-canvas) 88%
+    );
+}
+
+/* ---------------------------------------------------------------
+   The header is bare at the top of the page and frosts once the
+   content starts sliding beneath it. The bar is full-bleed; its
+   contents align to the same max-w-5xl column as the page.
+   --------------------------------------------------------------- */
+.site-header {
+    /* 64px on phones, 80px from md — collapsing to 50px once scrolled. */
+    --header-height: 4rem;
+    border-bottom: 1px solid transparent;
+    transition:
+        background-color 300ms ease,
+        border-color 300ms ease,
+        color 300ms ease,
+        backdrop-filter 300ms ease;
+}
+
+@media (min-width: 48rem) {
+    .site-header {
+        --header-height: 5rem;
+    }
+}
+
+.site-header.is-stuck {
+    --header-height: 3.125rem;
+}
+
+.header-inner {
+    height: var(--header-height);
+}
+
+/* The collapse is motion, so it only animates when motion is welcome;
+   otherwise the two heights simply swap. */
+@media (prefers-reduced-motion: no-preference) {
+    .header-inner {
+        transition: height 320ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+}
+
+.site-header.is-stuck {
+    background-color: rgb(250 248 245 / 0.72);
+    backdrop-filter: blur(14px) saturate(140%);
+    border-bottom-color: var(--color-line);
+}
+
+/* ---------------------------------------------------------------
+   The bar crosses the dark closing panel on every page. A pale
+   frost over black reads as a grey slab, so the header inverts for
+   exactly as long as it overlaps a section marked
+   data-invert-header — dark frost, light type, the accent swapped
+   for its dark-surface twin.
+   --------------------------------------------------------------- */
+.site-header.is-inverted {
+    color: var(--color-canvas);
+}
+
+.site-header.is-inverted.is-stuck {
+    background-color: rgb(18 17 16 / 0.72);
+    border-bottom-color: rgb(255 255 255 / 0.12);
+}
+
+.site-header.is-inverted .nav-meta {
+    color: rgb(250 248 245 / 0.6);
+    border-color: rgb(255 255 255 / 0.16);
+}
+
+.site-header.is-inverted .nav-link {
+    color: rgb(250 248 245 / 0.7);
+}
+
+.site-header.is-inverted .nav-link:hover {
+    color: var(--color-canvas);
+}
+
+/* The ink pill would vanish into the panel, so it trades places. */
+.site-header.is-inverted .nav-cta {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+}
+
+.site-header.is-inverted .nav-cta:hover {
+    background-color: var(--color-surface);
+}
+
+.site-header.is-inverted .nav-toggle {
+    border-color: rgb(255 255 255 / 0.25);
+}
+
+/* The accent is too dark to ring anything on a dark surface. */
+.site-header.is-inverted a:focus-visible,
+.site-header.is-inverted summary:focus-visible {
+    outline-color: var(--color-accent-lift);
+}
+
+/* A 200px wash of the page colour across the very top, so the cirrus
+   softens exactly where the header sits and the image resolves into the
+   canvas rather than meeting it at a hard edge. */
+.atmosphere-scrim {
+    background-image: linear-gradient(180deg, var(--color-canvas), transparent);
+}
+
+/* A fine, static film grain over the atmosphere keeps the large flat
+   areas from banding and gives the page a printed quality. */
+.grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+    mix-blend-mode: multiply;
+}
+
+/* ---------------------------------------------------------------
+   Motion
+   Every animated element's default state is FULLY VISIBLE. Scripting
+   opts in by stamping .js-motion on the root, and that opt-in lives
+   inside a no-preference query — so reduced motion and a failed
+   script both resolve to visible content.
+   --------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+    :root.js-motion .reveal {
+        opacity: 0;
+        transform: translateY(14px);
+        transition:
+            opacity 800ms cubic-bezier(0.16, 1, 0.3, 1),
+            transform 800ms cubic-bezier(0.16, 1, 0.3, 1);
+        transition-delay: var(--reveal-delay, 0ms);
+    }
+
+    :root.js-motion .reveal.is-visible {
+        opacity: 1;
+        transform: none;
+    }
+
+    .drift {
+        animation: atlas-drift 7s ease-in-out infinite;
+        animation-delay: var(--drift-delay, 0ms);
+    }
+}
+
+@keyframes atlas-drift {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+/* ---------------------------------------------------------------
+   Prose — raw entry HTML, where utilities cannot reach the elements.
+   --------------------------------------------------------------- */
+.prose {
+    font-size: var(--text-lg);
+    line-height: --spacing(8);
+    color: var(--color-muted);
+}
+
+.prose > * + * {
+    margin-top: --spacing(6);
+}
+
+.prose h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--text-3xl);
+    line-height: --spacing(10);
+    letter-spacing: -0.015em;
+    color: var(--color-ink);
+}
+
+.prose h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--text-2xl);
+    line-height: --spacing(8);
+    color: var(--color-ink);
+}
+
+.prose > h2 + *,
+.prose > h3 + * {
+    margin-top: --spacing(4);
+}
+
+.prose > * + h2 { margin-top: --spacing(14); }
+.prose > * + h3 { margin-top: --spacing(10); }
+
+.prose strong {
+    font-weight: 600;
+    color: var(--color-ink);
+}
+
+.prose em { font-style: italic; }
+
+.prose a {
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--color-line);
+}
+
+@variant hover {
+    .prose a {
+        color: var(--color-accent);
+        text-decoration-color: var(--color-accent);
+    }
+}
+
+.prose ul, .prose ol { padding-left: --spacing(5); }
+.prose ul { list-style-type: disc; }
+.prose ol { list-style-type: decimal; }
+.prose li::marker { color: var(--color-faint); }
+.prose li + li { margin-top: --spacing(2); }
+
+.prose blockquote {
+    border-left: 2px solid var(--color-accent);
+    padding-left: --spacing(6);
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: var(--text-2xl);
+    line-height: --spacing(9);
+    color: var(--color-ink);
+}
+
+.prose img {
+    width: 100%;
+    border-radius: min(1vw, 12px);
+    outline: 1px solid rgb(18 17 16 / 0.06);
+    outline-offset: -1px;
+}
+
+.prose code {
+    font-size: var(--text-sm);
+    background-color: var(--color-raised);
+    padding: --spacing(0.5) --spacing(1.5);
+    border-radius: var(--radius-sm);
+    color: var(--color-ink);
+}
+
+.prose pre {
+    background-color: var(--color-ink);
+    color: #EDE9E3;
+    padding: --spacing(5);
+    border-radius: var(--radius-xl);
+    overflow-x: auto;
+    font-size: var(--text-sm);
+    line-height: --spacing(6);
+}
+
+.prose pre code {
+    background-color: transparent;
+    padding: 0;
+    color: inherit;
+}
+
+.prose hr { border-color: var(--color-line); }

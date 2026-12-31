@@ -1,0 +1,19 @@
+fields:
+    note:
+        type: textarea
+        label: Footer note
+        rows: 3
+        default: Working from Lisbon with teams in London, Berlin, and New York.
+    ctaLabel:
+        type: text
+        label: Contact link label
+        default: hello@atlasflynn.com
+    social:
+        type: repeater
+        label: Elsewhere links
+        source: site.social
+        item_label: label
+        add_button_label: Add link
+        sub_fields:
+            label: text
+            url: url

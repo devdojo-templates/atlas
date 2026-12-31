@@ -1,0 +1,28 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: A short version
+    body:
+        type: textarea
+        label: First paragraph
+        rows: 5
+        default: I have been designing software for eleven years, most of it on products where the stakes are quietly high — money moving, health being tracked, someone doing their job for the ninth hour. That work taught me to care less about how a screen looks in a portfolio and more about how it behaves at 4pm on a bad Tuesday.
+    bodyTwo:
+        type: textarea
+        label: Second paragraph
+        rows: 5
+        default: I started at Sundial as the first designer, spent four years at Overtone on consumer apps, then led payments design at Harbor through the years it grew from a startup to an institution. Since 2019 I have worked independently, usually embedded with one team at a time.
+    bodyThree:
+        type: textarea
+        label: Third paragraph
+        rows: 5
+        default: I write here when something is worth thinking through properly. I read a great deal about how things are built — bridges and books as much as software — and most of what I believe about interfaces I stole from other disciplines.
+    image:
+        type: image
+        label: Image
+        default: /images/studio.jpg
+    imageAlt:
+        type: text
+        label: Image alt text
+        default: A pale oak desk with a closed laptop, printed proofs, a ceramic mug, and a small plant in soft daylight

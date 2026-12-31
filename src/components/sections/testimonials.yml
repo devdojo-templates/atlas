@@ -1,0 +1,14 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: What it is like to work together
+    testimonials:
+        type: repeater
+        label: Testimonials
+        item_label: name
+        add_button_label: Add testimonial
+        sub_fields:
+            quote: textarea
+            name: text
+            title: text

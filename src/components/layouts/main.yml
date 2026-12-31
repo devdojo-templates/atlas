@@ -1,0 +1,18 @@
+fields:
+    title:
+        type: text
+        label: Page title
+        default: Atlas Flynn — Developer/Designer
+    description:
+        type: textarea
+        label: Meta description
+        rows: 3
+        default: Developer and designer working with teams on interfaces, design systems, and the writing in between.
+    atmosphere:
+        type: image
+        label: Atmosphere image
+        default: /images/atmosphere.jpg
+    showAtmosphere:
+        type: toggle
+        label: Show the atmosphere wash
+        default: "1"

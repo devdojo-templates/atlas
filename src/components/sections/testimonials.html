@@ -1,0 +1,20 @@
+<Props heading="What it is like to work together" />
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 py-20 md:py-28">
+        <h2 class="display-section reveal font-display font-normal text-balance">{heading}</h2>
+
+        <div class="mt-14 grid gap-x-8 gap-y-10 md:grid-cols-2">
+            <Foreach testimonials="item">
+                <figure class="reveal rounded-3xl bg-surface p-8 outline-1 -outline-offset-1 outline-ink/10 md:even:mt-12">
+                    <blockquote class="font-display text-xl leading-8 text-pretty text-ink">
+                        <p>&ldquo;{item.quote}&rdquo;</p>
+                    </blockquote>
+                    <figcaption class="mt-6 border-t border-line pt-5 text-sm">
+                        <span class="font-medium">{item.name}</span>
+                        <span class="text-muted"> — {item.title}</span>
+                    </figcaption>
+                </figure>
+            </Foreach>
+        </div>
+    </div>
+</section>

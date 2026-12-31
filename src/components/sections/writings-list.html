@@ -1,0 +1,39 @@
+<Props
+    heading="Recent writing"
+    intro="Occasional notes on interface craft, design systems, and the parts of the work that resist being turned into a process."
+    limit="3"
+    showLink="1"
+    linkLabel="All writing"
+    linkUrl="/writing"
+/>
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 py-20 md:py-28">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+            <div>
+                <h2 class="display-section reveal font-display font-normal text-balance">{heading}</h2>
+                <p class="reveal mt-4 max-w-[52ch] text-base text-pretty text-muted">{intro}</p>
+            </div>
+            <If showLink>
+                <a href="{linkUrl}" class="reveal text-base font-medium underline decoration-line underline-offset-4 hover:text-accent hover:decoration-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">{linkLabel}</a>
+            </If>
+        </div>
+
+        <ul role="list" class="mt-12 border-t border-line">
+            <Foreach writing="entry">
+                <li class="reveal border-b border-line">
+                    <a href="{entry.link}" class="group flex flex-col gap-3 py-7 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent md:flex-row md:items-baseline md:gap-8">
+                        <div class="flex shrink-0 items-center gap-3 text-sm text-muted md:w-52">
+                            <span class="tabular-nums">{entry.dateFormatted}</span>
+                        </div>
+                        <div class="md:flex-1 md:min-w-0">
+                            <h3 class="font-display text-xl font-normal text-pretty group-hover:text-accent">{entry.title}</h3>
+                            <p class="mt-2 max-w-[62ch] text-base text-pretty text-muted">{entry.description}</p>
+                        </div>
+                        <span class="shrink-0 text-sm text-muted tabular-nums">{entry.readTime}</span>
+                    </a>
+                </li>
+                <Break condition="loop.iteration == limit" />
+            </Foreach>
+        </ul>
+    </div>
+</section>

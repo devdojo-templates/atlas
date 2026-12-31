@@ -1,0 +1,4 @@
+fields:
+    heading: { type: text, label: Heading, default: More writing }
+    current: { type: text, label: Slug to exclude, default: "" }
+    limit: { type: number, label: Related entries to show, min: 1, max: 12, step: 1, default: "4" }

@@ -1,0 +1,15 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: Where I have worked
+    experience:
+        type: repeater
+        label: Roles
+        item_label: role
+        add_button_label: Add role
+        sub_fields:
+            role: text
+            company: text
+            period: text
+            note: textarea

@@ -1,0 +1,25 @@
+<Props
+    heading="A short version"
+    body="I have been designing software for eleven years, most of it on products where the stakes are quietly high — money moving, health being tracked, someone doing their job for the ninth hour. That work taught me to care less about how a screen looks in a portfolio and more about how it behaves at 4pm on a bad Tuesday."
+    bodyTwo="I started at Sundial as the first designer, spent four years at Overtone on consumer apps, then led payments design at Harbor through the years it grew from a startup to an institution. Since 2019 I have worked independently, usually embedded with one team at a time."
+    bodyThree="I write here when something is worth thinking through properly. I read a great deal about how things are built — bridges and books as much as software — and most of what I believe about interfaces I stole from other disciplines."
+    image="/images/studio.jpg"
+    imageAlt="A pale oak desk with a closed laptop, printed proofs, a ceramic mug, and a small plant in soft daylight"
+/>
+<section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-6 py-20 md:py-28">
+        <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
+            <div class="lg:col-span-6">
+                <h2 class="display-section reveal font-display font-normal text-balance">{heading}</h2>
+                <div class="reveal mt-8 space-y-6 [--reveal-delay:90ms]">
+                    <p class="max-w-[62ch] text-base text-pretty text-muted">{body}</p>
+                    <p class="max-w-[62ch] text-base text-pretty text-muted">{bodyTwo}</p>
+                    <p class="max-w-[62ch] text-base text-pretty text-muted">{bodyThree}</p>
+                </div>
+            </div>
+            <div class="reveal lg:col-span-6 [--reveal-delay:160ms]">
+                <img loading="lazy" decoding="async" src="{image}" alt="{imageAlt}" width="1600" height="1067" class="w-full rounded-3xl object-cover outline-1 -outline-offset-1 outline-ink/10">
+            </div>
+        </div>
+    </div>
+</section>

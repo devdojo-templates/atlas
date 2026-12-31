@@ -1,0 +1,22 @@
+[
+    {
+        "quote": "Atlas found the problem we had been describing wrong for a year. The redesign shipped in nine weeks and support tickets about onboarding dropped by two thirds.",
+        "name": "Priya Raghunathan",
+        "title": "VP Product, Harbor"
+    },
+    {
+        "quote": "The design system was the first one our engineers actually wanted to use. Two years on it is still the default, which tells you more than any launch metric.",
+        "name": "Tobias Lindqvist",
+        "title": "Head of Engineering, Relay"
+    },
+    {
+        "quote": "We expected screens. We got a much sharper argument about what the product was for, and the screens followed from that.",
+        "name": "Amara Osei",
+        "title": "Co-founder, Fieldnotes"
+    },
+    {
+        "quote": "Careful, fast, and completely unprecious about being wrong. Atlas rewrote a flow three times in a week because the research kept saying something inconvenient.",
+        "name": "Daniel Whitmore",
+        "title": "Director of Design, Northwind"
+    }
+]

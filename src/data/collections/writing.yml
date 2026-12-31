@@ -1,0 +1,9 @@
+fields:
+    title: text
+    slug: text
+    link: url
+    description: textarea
+    dateFormatted: text
+    readTime: text
+    topic: text
+    content: richtext

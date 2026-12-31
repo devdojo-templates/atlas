@@ -1,0 +1,22 @@
+[
+    {
+        "question": "How do projects usually start?",
+        "answer": "With a call and then a short paid discovery — usually a week. I would rather find out early that the problem is different from the brief, and you get a written plan out of it either way."
+    },
+    {
+        "question": "Do you work with engineers directly?",
+        "answer": "Always. I write and review front-end code, and I would rather pair on a tricky state than hand over a static file and hope. Most of my best work happened in a shared branch."
+    },
+    {
+        "question": "What does a typical engagement cost?",
+        "answer": "Project work starts around €12,000 and is quoted as a fixed scope after discovery. Ongoing partnerships are billed monthly. No hourly billing — it rewards the wrong things."
+    },
+    {
+        "question": "Can you take on a redesign of something live?",
+        "answer": "Yes, and it is most of what I do. Redesigns are mostly archaeology: understanding why the current thing is the way it is before changing any of it."
+    },
+    {
+        "question": "How far ahead are you booked?",
+        "answer": "Usually four to six weeks. Short audits can often start sooner — worth asking even if the timing looks tight."
+    }
+]

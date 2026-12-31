@@ -1,0 +1,18 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: What I work in
+    intro:
+        type: textarea
+        label: Introduction
+        rows: 3
+        default: Tools matter less than people think, but these are the ones I reach for.
+    tools:
+        type: repeater
+        label: Tools
+        item_label: name
+        add_button_label: Add tool
+        sub_fields:
+            name: text
+            note: text

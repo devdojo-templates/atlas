@@ -1,0 +1,12 @@
+fields:
+    title: { type: text, label: Title, default: Project }
+    category: { type: text, label: Discipline, default: "" }
+    year: { type: text, label: Year, default: "" }
+    client: { type: text, label: Client, default: "" }
+    role: { type: text, label: Role, default: "" }
+    summary: { type: textarea, label: Summary, rows: 3, default: "" }
+    outcome: { type: text, label: Outcome badge, default: "" }
+    image: { type: image, label: Cover image, default: "" }
+    imageAlt: { type: text, label: Cover alt text, default: "" }
+    backLabel: { type: text, label: Back link label, default: All projects }
+    backUrl: { type: url, label: Back link, default: /projects }

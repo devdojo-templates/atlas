@@ -1,0 +1,19 @@
+fields:
+    heading:
+        type: text
+        label: Heading
+        default: How I can help
+    intro:
+        type: textarea
+        label: Introduction
+        rows: 3
+        default: Four shapes of engagement. Most work starts as one and quietly becomes another.
+    services:
+        type: repeater
+        label: Services
+        item_label: title
+        add_button_label: Add service
+        sub_fields:
+            title: text
+            description: textarea
+            tags: text
